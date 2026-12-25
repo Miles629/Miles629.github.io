@@ -1,6 +1,6 @@
 {
-  "version": "c7c0b10338d0683c3ff1f34f9690ca83d25d7e73",
-  "updatedAt": "2026-12-19T10:43:21Z",
+  "version": "d7ee1eb1632da45a5c760d83e6a4e9aefcfdaa38",
+  "updatedAt": "2026-12-25T15:21:03Z",
   "pages": [
     {
       "title": "Caoyuan Ma",
@@ -29,8 +29,8 @@
         },
         {
           "id": "research-3",
-          "heading": "Publications",
-          "text": "SAI Labs, Y Bao, etc. Caoyuan Ma arXiv , 2025 Caoyuan Ma , Liuwenpu, Weichu Xie, Tian Gu, Shilei Zhao, Lingxi Min, Shuai Dong, Yuqi Xu, Ji Zhao, Ziyue Wang, Wenzheng Chang, Taiqiang Wu, Yongfu Zhu, Wenqi Shao, Yinqiang Zheng arXiv , 2026 Caoyuan Ma* , Tian Gu*, Liuwenpu, Weichu Xie, Shuai Dong, Yuqi Xu, Ji Zhao, Ziyue Wang, Wenzheng Chang, Taiqiang Wu, Yongfu Zhu, Wenqi Shao, Zheng Wang, Yinqiang Zheng arXiv , 2026 Runqi Wang*, Caoyuan Ma* , Guopeng Li*, Zheng Wang International Conference on Computer Vision (ICCV) , 2025 Haoyang Chen*, Dongfang Sun*, Caoyuan Ma* , Shiqin Wang, Kewei Zhang, Zheng Wang, Zhixiang Wang International Conference on Computer Vision (ICCV) , 2025 Runqi Wang*, Caoyuan Ma* , Jian Zhao, Hanrui Xu, Dongfang Sun, Haoyang Chen, Lin Xiong, Zheng Wang, Xuelong Li ACM International Conference on Multimedia (ACM MM) , 2024 Zhimin Zhang*, Bi'an Du*, Caoyuan Ma , Zheng Wang, Wei Hu ACM International Conference on Multimedia (ACM MM) , 2025 Yifan Duan, Jian Zhao, Junyuan Mao, Hao Wu, Jingyu Xu, Caoyuan Ma , Kai Wang, Kun Wang, Xuelong Li Neural Information Processing Systems (NeurIPS) , 2024 Caoyuan Ma , Yu-Lun Liu, Zhixiang Wang, Wu Liu, Xinchen Liu, Zheng Wang Computer Vision and Pattern Recognition (CVPR) , 2024 Fengji Zhang, Xiao Yu, Jacky Keung, Fuyang Li, Zhiwen Xie, Zhen Yang, Caoyuan Ma , Zhimin Zhang Information and Software Technology , 2022"
+          "heading": "Aligning Verified Hidden States Empowers RL Reasoning",
+          "text": "Ziyue Wang, Aomufei Yuan, Yongfu Zhu, Shuai Dong, Wenpu Liu, Yiran Yao, Weichu Xie, Yuqi Xu, Caoyuan Ma , Wenqi Shao, Xiaoying Zhang, Nan Duan, Jiaqi Wang International Conference on Learning Representations (ICLR) , 2027 SAI Labs, Y Bao, etc. Caoyuan Ma arXiv , 2025 Caoyuan Ma , Liuwenpu, Weichu Xie, Tian Gu, Shilei Zhao, Lingxi Min, Shuai Dong, Yuqi Xu, Ji Zhao, Ziyue Wang, Wenzheng Chang, Taiqiang Wu, Yongfu Zhu, Wenqi Shao, Yinqiang Zheng arXiv , 2026 Caoyuan Ma* , Tian Gu*, Liuwenpu, Weichu Xie, Shuai Dong, Yuqi Xu, Ji Zhao, Ziyue Wang, Wenzheng Chang, Taiqiang Wu, Yongfu Zhu, Wenqi Shao, Zheng Wang, Yinqiang Zheng arXiv , 2026 Runqi Wang*, Caoyuan Ma* , Guopeng Li*, Zheng Wang International Conference on Computer Vision (ICCV) , 2025 Haoyang Chen*, Dongfang Sun*, Caoyuan Ma* , Shiqin Wang, Kewei Zhang, Zheng Wang, Zhixiang Wang International Conference on Computer Vision (ICCV) , 2025 Runqi Wang*, Caoyuan Ma* , Jian Zhao, Hanrui Xu, Dongfang Sun, Haoyang Chen, Lin Xiong, Zheng Wang, Xuelong Li ACM International Conference on Multimedia (ACM MM) , 2024 Zhimin Zhang*, Bi'an Du*, Caoyuan Ma , Zheng Wang, Wei Hu ACM International Conference on Multimedia (ACM MM) , 2025 Yifan Duan, Jian Zhao, Junyuan Mao, Hao Wu, Jingyu Xu, Caoyuan Ma , Kai Wang, Kun Wang, Xuelong Li Neural Information Processing Systems (NeurIPS) , 2024 Caoyuan Ma , Yu-Lun Liu, Zhixiang Wang, Wu Liu, Xinchen Liu, Zheng Wang Computer Vision and Pattern Recognition (CVPR) , 2024 Fengji Zhang, Xiao Yu, Jacky Keung, Fuyang Li, Zhiwen Xie, Zhen Yang, Caoyuan Ma , Zhimin Zhang Information and Software Technology , 2022"
         }
       ]
     },
